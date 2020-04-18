@@ -17,3 +17,4 @@
 * [[API] Creating custom vehicle types](https://github.com/legofreak107/VehiclesPlusDocs/wiki/%5BAPI%5D-Creating-custom-vehicle-types)
 * [[API] Creating custom vehicle parts](https://github.com/legofreak107/VehiclesPlusDocs/wiki/%5BAPI%5D-Creating-custom-vehicle-parts)
 * [[API] Adding functionality to seats](https://github.com/legofreak107/VehiclesPlusDocs/wiki/%5BAPI%5D-Adding-functionality-to-seats)
+* [[API] Documentation](https://legofreak107.github.io/VehiclesPlusDocs/)
