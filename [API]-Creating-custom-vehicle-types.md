@@ -8,12 +8,10 @@ ControllingSeat will create a new seat that listens for input.
 The Class should look like this. (This is the Turret part)
   
 ```Java
+// This annotation will tell the serializer to include this class in saving
 @IncludeInSerialize
-@Getter
-@Setter
-@NoArgsConstructor
 public class Turret extends Colorable {
-
+    // This annotation will tell the serializer to include this variable in saving
     @VPSerializable
     private Integer rotationOffset;
     @VPSerializable
@@ -81,9 +79,34 @@ public class Turret extends Colorable {
 }
 ```
 
-Then if you create a new vehicle config you will need edit the vehicleType
+Then if you create a new vehicle config you will need edit to add this part to the yml
 ```yml
-vehicleType: <new vehicle type class>
+    # The name of the class
+    className: me.legofreak107.vehiclesplus.vehicles.objects.base.Turret
+
+    # The custom variables in the class
+    explosionSize: 3.0
+
+    # The custom variables in the class
+    ammo:
+      ==: org.bukkit.inventory.ItemStack
+      type: TNT
+
+    # The custom variables in the class
+    skin:
+      ==: org.bukkit.inventory.ItemStack
+      type: LEATHER_BOOTS
+      damage: 9
+      meta:
+        ==: ItemMeta
+        meta-type: LEATHER_ARMOR
+        Unbreakable: true
+    color: *id001
+    xOffset: -0.5
+    yOffset: 0.0
+    UID: b120b80f-5f94-42ae-98c6-13b3dc137b3c
+    zOffset: 0.0
+    isCustomPlaced: false
 ```
 
-After you have done this, the vehicle should load in using the newly created VehicleType class.
+After you have done this, the vehicle should load in using the newly created part class.
