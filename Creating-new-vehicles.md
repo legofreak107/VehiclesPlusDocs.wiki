@@ -10,7 +10,7 @@ Copy the ExampleCar.yml file and rename it to the new name of the car.
 ![](https://i.imgur.com/adTE8tD.png)
 
 ## Step 3
-Now we will open the new copied file, I recommend using Notepad++ but there are a lot of other programs that will work too.
+Now we will open the newly copied file, I recommend using Notepad++ but there are a lot of other programs that will work too.
 
 It will look like this:
 
