@@ -1,5 +1,7 @@
 Create a new Class that extends VehicleType
 
+The Class should look like this.
+
 ```Java
     /**
      * The main movement type of the vehicle
@@ -45,4 +47,9 @@ Create a new Class that extends VehicleType
     public TiltType getTiltType() {
         return tiltType;
     }
+```
+
+Then if you create a new vehicle config you will need edit the vehicleType
+```yml
+vehicleType: <new vehicle type class>
 ```
