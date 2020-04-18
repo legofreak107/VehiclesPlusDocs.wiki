@@ -273,3 +273,6 @@ hitbox:
   height: 1.0
 ```
 
+## Step 4
+When you are done editting, save the file. And use /vp reload to reload the data.
+
