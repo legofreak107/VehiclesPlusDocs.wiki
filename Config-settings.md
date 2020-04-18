@@ -1,6 +1,7 @@
 This is the config version, do not touch this.  
 ```yml
-config-version: 1.0.5  **
+config-version: 1.0.5
+```
 
 This is the locale setting, you can change this to the pre generated en or nl settings, or you can make your own translation using [this](https://github.com/legofreak107/VehiclesPlusDocs/wiki/Custom-language) wiki  
 ```yml
