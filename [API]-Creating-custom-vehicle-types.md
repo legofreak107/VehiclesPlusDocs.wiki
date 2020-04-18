@@ -53,3 +53,5 @@ Then if you create a new vehicle config you will need edit the vehicleType
 ```yml
 vehicleType: <new vehicle type class>
 ```
+
+After you have done this, the vehicle should load in using the newly created VehicleType class.
