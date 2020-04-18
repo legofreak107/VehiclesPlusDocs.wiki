@@ -11,7 +11,6 @@
 * [Create rims](https://github.com/legofreak107/VehiclesPlusDocs/wiki/Create-rims)
 * [Create fuels](https://github.com/legofreak107/VehiclesPlusDocs/wiki/Create-fuels)
 * [Spawning vehicle parts](https://github.com/legofreak107/VehiclesPlusDocs/wiki/Spawning-vehicle-parts)
-* [Spawning paint](https://github.com/legofreak107/VehiclesPlusDocs/wiki/Spawning-paint)
 * [Custom locale files](https://github.com/legofreak107/VehiclesPlusDocs/wiki/Custom-language)
 
 **ADVANCED**
